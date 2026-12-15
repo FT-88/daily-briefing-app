@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T12:40:21+08:00",
+  "updatedAt": "2026-12-15T12:12:56+08:00",
   "news": [
     {
       "category": "央行",
@@ -77,28 +77,28 @@
   ],
   "businessTips": [
     {
-      "term": "Opportunity Cost",
+      "term": "Pareto Principle (80/20 Rule)",
       "category": "通用商业",
-      "explanationEn": "Opportunity cost is the value of the next-best alternative you give up when you make a choice. Every decision with limited time or money has one, even when no cash changes hands. Naming it makes trade-offs explicit and stops you judging options in isolation.",
-      "explanationZh": "机会成本是你做出选择时放弃的次优选项的价值。只要时间或资金有限，每个决策都有机会成本，即使没有现金流出。把它说清楚能让取舍透明，避免孤立地评估方案。",
-      "exampleEn": "A manager spends 10 hours a week on bookkeeping she could outsource for $200. If her time brings in $100 an hour elsewhere, doing it herself costs $800 in lost opportunity.",
-      "exampleZh": "一位经理每周花10小时做账，外包只需200美元。如果她的时间在别处每小时能创造100美元，自己做账的机会成本就是800美元。"
+      "explanationEn": "The Pareto Principle observes that roughly 80% of outcomes come from 20% of causes. In business, a small share of customers, products or activities usually drives most of the revenue or the problems. It is a heuristic, not an exact law, but it helps you decide where to focus limited time and money.",
+      "explanationZh": "帕累托法则指大约80%的结果来自20%的原因。在商业中，少数客户、产品或活动往往贡献了大部分收入或问题。它是经验法则而非精确定律，但能帮你把有限的时间和资源集中到最关键的地方。",
+      "exampleEn": "A retailer finds that 20% of its SKUs generate 75% of profit. It stops stocking the long tail of slow sellers and spends the freed-up cash on its best performers.",
+      "exampleZh": "某零售商发现20%的单品贡献了75%的利润，于是砍掉大量滞销品，把腾出的资金投入到最畅销的商品上。"
     },
     {
-      "term": "Minimum Viable Product (MVP)",
+      "term": "Customer Acquisition Cost (CAC) vs. Lifetime Value (LTV)",
       "category": "创业副业",
-      "explanationEn": "An MVP is the simplest version of a product that lets you test a core assumption with real customers. The goal is learning, not polish. It cuts the time and money spent before you know whether anyone wants the product.",
-      "explanationZh": "MVP是能用真实客户检验核心假设的最简版本产品，目标是学习而非完美，能在确认是否有人需要之前大幅节省时间和资金。",
-      "exampleEn": "Before building a meal-prep app, a side-hustler sells five weekly meal boxes through a simple form and messaging. If people reorder, they invest in building the app.",
-      "exampleZh": "在开发备餐App之前，副业创业者先用简单表单和聊天工具每周卖五份餐盒。如果客户复购，再投入开发App。"
+      "explanationEn": "CAC is what you spend to win one new customer; LTV is the total gross profit that customer brings over the relationship. A common rule of thumb is that LTV should be at least 3x CAC. If it is lower, growth burns cash faster than it creates value.",
+      "explanationZh": "CAC是获得一位新客户的花费，LTV是该客户在整个合作期内带来的毛利总和。常见经验是LTV至少应为CAC的3倍，否则越增长越烧钱。",
+      "exampleEn": "A side-hustle coffee subscription spends $30 on ads per subscriber, and each subscriber yields $120 of gross profit over a year. The 4x ratio says it is safe to scale ad spend.",
+      "exampleZh": "一个咖啡订阅副业每获得一位订阅者花30美元广告费，而每位订阅者一年带来120美元毛利。4倍的比例说明可以放心加大投放。"
     },
     {
-      "term": "Duration (Bond Interest-Rate Sensitivity)",
+      "term": "Real vs. Nominal Returns",
       "category": "投资金融",
-      "explanationEn": "Duration estimates how much a bond's price changes when interest rates move by one percentage point. A bond with a duration of 7 loses roughly 7% if rates rise 1 point. Longer-duration bonds are more sensitive, which matters when central banks are hiking.",
-      "explanationZh": "久期衡量利率变动一个百分点时债券价格的变化幅度。久期为7的债券在利率上升1个百分点时大约下跌7%。久期越长越敏感，在央行加息时尤其重要。",
-      "exampleEn": "With the Fed raising rates, an investor swaps a 10-year bond fund (duration about 8) for a 2-year fund (duration about 2) to reduce price swings.",
-      "exampleZh": "美联储加息背景下，投资者把久期约8的10年期债券基金换成久期约2的2年期基金，以降低价格波动。"
+      "explanationEn": "A nominal return is the headline percentage an investment earns; a real return subtracts inflation, showing the change in actual purchasing power. Ignoring the difference makes cash and low-yield assets look safer than they are. Taxes and fees reduce the real return further.",
+      "explanationZh": "名义收益率是投资的账面收益百分比，实际收益率则扣除通胀，反映购买力的真实变化。忽略两者区别会让现金和低收益资产显得比实际更安全，税费还会进一步压低实际收益。",
+      "exampleEn": "A savings account paying 4% while inflation runs at 3% gives a real return of about 1%. If inflation rises to 5%, the same account loses purchasing power despite paying 4%.",
+      "exampleZh": "储蓄账户利率4%、通胀3%，实际收益约1%；若通胀升到5%，即使仍拿4%利息，购买力也在缩水。"
     }
   ]
 }
