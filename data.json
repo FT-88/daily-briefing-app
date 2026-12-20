@@ -1,128 +1,104 @@
 {
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-16T12:30:00+08:00",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T14:58:00+08:00",
   "news": [
     {
       "category": "股市",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-      "titleEn": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets",
-      "conclusionEn": "The Dow fell 1.6% on Tuesday, turning negative for 2026, as the S&P 500 dropped over 1.2% and the Nasdaq fell 0.8%.",
-      "conclusionZh": "道指周二跌1.6%，年内涨幅归零。",
-      "whyEn": "A broad selloff driven by rate-hike fears hits retirement portfolios and signals fading risk appetite.",
-      "whyZh": "加息担忧引发全面抛售，风险偏好降温。",
-      "detailEn": "Hotter-than-expected wholesale inflation raised the prospect of a Fed rate hike in January. The Dow is now well below its record close of 54,349 set on Aug. 5. The 10-year Treasury yield was about 4.86% and the VIX around 25 late in the session. Year-to-date Dow laggards include Nike, Salesforce and Nvidia.",
-      "detailZh": "高于预期的批发通胀数据提升了美联储1月加息的可能性。道指较8月5日创下的54,349点历史收盘高位已大幅回落。尾盘10年期美债收益率约4.86%，VIX约25。年内道指表现最差的成分股包括耐克、Salesforce和英伟达。"
-    },
-    {
-      "category": "宏观",
-      "source": "Seoul Economic Daily",
-      "sourceUrl": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low",
-      "titleEn": "Dow Falls 1.6% on PPI Pressure; Nvidia Hits Year Low",
-      "conclusionEn": "November core PPI rose 0.4% versus a 0.2% forecast, and New York Fed's Williams said further tightening next year is highly likely.",
-      "conclusionZh": "11月核心PPI上涨0.4%，高于预期的0.2%。",
-      "whyEn": "Sticky producer inflation makes more Fed hikes likely, raising borrowing costs for firms and households.",
-      "whyZh": "生产端通胀顽固，加息预期升温，企业与家庭借贷成本上升。",
-      "detailEn": "Headline PPI fell 0.1% month on month, in line with forecasts, and rose 5.7% year on year versus a 6.0% forecast. The core reading was the surprise. NY Fed President John Williams said further tightening next year was highly likely to be appropriate. The Dow closed at 47,713.51, its fifth straight daily loss.",
-      "detailZh": "PPI环比下降0.1%，符合预期，同比上涨5.7%，低于预期的6.0%。真正的意外来自核心数据。纽约联储主席威廉姆斯表示明年进一步收紧「很可能」是适当的。道指收于47,713.51点，连续第五个交易日下跌。"
-    },
-    {
-      "category": "科技",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-      "titleEn": "Nvidia closes below $120, its lowest since May 2025",
-      "conclusionEn": "Nvidia closed below $120, with its market cap about 50% below its October peak at roughly $2.9 trillion.",
-      "conclusionZh": "英伟达收盘跌破120美元，市值较10月高点腰斩。",
-      "whyEn": "As the AI bellwether, Nvidia's slide drags on tech indices and AI-linked investment sentiment.",
-      "whyZh": "作为AI风向标，英伟达下跌拖累科技股与AI投资情绪。",
-      "detailEn": "Seoul Economic Daily reported the close at $119.22, less than half the $243.37 peak of Oct. 6 and the lowest of 2026. Oracle rose nearly 10% after beating fiscal Q2 estimates, though its data-center build-out consumes cash. The Philadelphia Semiconductor Index fell 0.52%.",
-      "detailZh": "首尔经济日报报道收盘价为119.22美元，不到10月6日243.37美元峰值的一半，为2026年最低。甲骨文因财年第二季度业绩超预期上涨近10%，但其数据中心建设持续消耗现金。费城半导体指数下跌0.52%。"
-    },
-    {
-      "category": "并购",
-      "source": "AstraZeneca (SEC 6-K)",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm",
-      "titleEn": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
-      "conclusionEn": "AstraZeneca agreed to buy Rhythm for $128 per share in cash, about $10.1 billion, plus a contingent value right worth up to $14 per share.",
-      "conclusionZh": "阿斯利康以每股128美元现金收购Rhythm，约101亿美元。",
-      "whyEn": "It is a large bet on obesity-related rare disease drugs and shows big pharma's appetite for deals.",
-      "whyZh": "体现大药企对肥胖相关罕见病药物的并购胃口。",
-      "detailEn": "The upfront price is a 48% premium to Rhythm's Nov. 3 close, and 64% including the CVR (up to about $1.1 billion more). AstraZeneca will fund it with new debt under a committed bridge facility and expects low-to-mid single-digit core EPS dilution through 2029. Closing is expected in the first half of 2027, pending shareholder and regulatory approvals.",
-      "detailZh": "收购价较Rhythm 11月3日收盘价溢价48%，计入或有价值权(最高约11亿美元)后溢价64%。阿斯利康将通过有全额承诺的过桥贷款以新增债务融资，预计到2029年对核心每股收益有低至中个位数百分比摊薄。预计2027年上半年完成，尚待股东及监管批准。"
-    },
-    {
-      "category": "澳洲市场",
-      "source": "ABC News",
-      "sourceUrl": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
-      "titleEn": "Markets live updates: AMP forecasts 'mild recession' and four rate cuts, ASX falls sharply as banks dumped",
-      "conclusionEn": "The ASX shed about $40 billion on Wednesday as banks and miners were sold off; AMP sees a 55% chance of a mild recession in 2027.",
-      "conclusionZh": "澳股蒸发约400亿澳元，AMP预测明年或现温和衰退。",
-      "whyEn": "It points to weakening Australian growth and possible RBA easing, affecting mortgages, banks and savers.",
-      "whyZh": "关系到澳洲经济走弱、澳联储降息及房贷与银行股。",
-      "detailEn": "Westpac fell 4.6%, ANZ 2.5% and NAB 1.8% after Morgan Stanley warned of sector earnings downgrades. AMP's Shane Oliver expects four cash rate cuts from 4.85% to 3.85% starting May 2027. The S&P Global flash composite PMI dropped to 42.4 in December from 46.3. Westpac expects unemployment to reach 5.5%.",
-      "detailZh": "摩根士丹利警告银行业盈利将被下调后，西太银行下跌4.6%，澳新银行下跌2.5%，国民银行下跌1.8%。AMP的Shane Oliver预计2027年5月起降息四次，现金利率从4.85%降至3.85%。12月S&P全球综合PMI初值从46.3降至42.4。西太银行预计失业率将升至5.5%。"
-    },
-    {
-      "category": "能源",
-      "source": "Seoul Economic Daily",
-      "sourceUrl": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low",
-      "titleEn": "Brent and WTI settle at lowest levels since early August",
-      "conclusionEn": "Brent settled at $83.17, down 1.90%, and WTI at $76.08, down 1.86%.",
-      "conclusionZh": "布伦特原油收于83.17美元，WTI收于76.08美元，均为8月初以来最低。",
-      "whyEn": "Lower oil eases inflation pressure and fuel costs but hurts energy producers.",
-      "whyZh": "油价走低缓解通胀与燃料成本，但打击能源企业。",
-      "detailEn": "Energy stocks fell, with the XLE energy ETF down 1.8% per Yahoo Finance. Falling crude partly offsets the hot producer-price data, but it reflects weaker demand expectations amid a risk-off market. In Australia, Viva Energy dropped 16.9% as its Geelong refining margin more than halved in November.",
-      "detailZh": "据雅虎财经，能源板块ETF XLE下跌1.8%。原油下跌部分抵消了生产端通胀数据偏热的影响，但也反映出避险情绪下需求预期转弱。在澳大利亚，Viva Energy因Geelong炼油利润率11月减半以上而下跌16.9%。"
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+      "titleEn": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
+      "conclusionEn": "US stocks surged on Dec 17 as Nvidia and other chipmakers rallied, with the Nasdaq up 4.1% and the S&P 500 up 3.2%.",
+      "conclusionZh": "12月17日美股大涨，纳指涨4.1%，芯片股领涨。",
+      "whyEn": "It was the S&P 500's second-largest one-day gain of 2026 and pushed all three major averages back into positive territory for the year.",
+      "whyZh": "标普500录得今年第二大单日涨幅，三大指数全年转涨，影响全球科技与AI相关资产。",
+      "detailEn": "The Nasdaq Composite rose 4.14% to 24,420.18, the S&P 500 gained 3.19% to 7,196.60 and the Dow added 1,057 points to 48,973.79. Nvidia and AMD each rose more than 11% after weeks of heavy selling. The S&P 500 is still about 8% below its record close. Wells Fargo downgraded Micron to equal weight ahead of its earnings, a reminder that sentiment on AI hardware remains fragile.",
+      "detailZh": "纳斯达克综合指数涨4.14%至24,420.18点，标普500涨3.19%至7,196.60点，道指上涨1,057点至48,973.79点。英伟达和AMD均大涨超过11%，此前已连续遭遇抛售。标普500仍较历史高点低约8%。富国银行在美光财报前将其评级下调至「持有」，显示市场对AI硬件的情绪依然脆弱。"
     },
     {
       "category": "加密货币",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-      "titleEn": "Bitcoin falls toward $45,000, a low not seen in nearly three years",
-      "conclusionEn": "Bitcoin slid toward $45,000, its lowest level in almost three years.",
-      "conclusionZh": "比特币跌向4.5万美元，近三年新低。",
-      "whyEn": "It shows risk assets broadly under pressure from rate-hike fears.",
-      "whyZh": "显示风险资产整体受加息担忧压制。",
-      "detailEn": "The drop came alongside the equity selloff and rising Treasury yields. Higher expected rates reduce appetite for speculative assets. The VIX was around 25 in late trading, signalling elevated market stress.",
-      "detailZh": "比特币下跌与股市抛售及美债收益率上升同步。预期利率走高会削弱投资者对投机性资产的兴趣。尾盘VIX约25，显示市场压力较高。"
+      "source": "Reuters",
+      "sourceUrl": "https://za.investing.com/news/economy-news/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026-4635705",
+      "titleEn": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "conclusionEn": "Bitcoin is down about 46% in 2026 and trades near $46,000, with banks cutting their 2027 forecasts.",
+      "conclusionZh": "比特币今年跌约46%，机构下调2027年预测。",
+      "whyEn": "It signals that the crypto market is on track for its worst year since 2022 and that institutional demand has weakened.",
+      "whyZh": "加密市场正迎来2022年以来最差年份，机构资金流出，影响ETF投资者与风险资产情绪。",
+      "detailEn": "Bitcoin trades near $46,000, far below its 2025 record above $126,000. TD Cowen cut its end-2027 forecast by just over a third to $104,038, while Standard Chartered lowered its 2026 target to $60,000 and halved its 2027 target to $100,000. Investors pulled $8.2 billion from US spot bitcoin ETFs between Oct 30 and Dec 4. Analysts expect subdued trading unless macro conditions ease.",
+      "detailZh": "比特币目前约4.6万美元，远低于2025年超过12.6万美元的历史高点。TD Cowen将2027年底预测下调逾三分之一至104,038美元；渣打将2026年目标下调至6万美元，2027年目标减半至10万美元。10月30日至12月4日美国现货比特币ETF净流出82亿美元。分析师预计除非宏观环境好转，否则行情将保持低迷。"
     },
     {
-      "category": "澳洲企业",
-      "source": "ABC News",
-      "sourceUrl": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
-      "titleEn": "J.P. Morgan estimates Woolworths cyber-attack will cut sales by almost $850 million",
-      "conclusionEn": "J.P. Morgan estimates the Woolworths cyber-attack will cut sales by almost $850 million and 2027 EBIT by $390 million.",
-      "conclusionZh": "摩根大通估算Woolworths网络攻击将减少销售额近8.5亿澳元。",
-      "whyEn": "It shows how cyber incidents can materially hit earnings of major retailers during peak Christmas trading.",
-      "whyZh": "显示网络攻击可在圣诞旺季重创大型零售商盈利。",
-      "detailEn": "Woolworths has suspended online shopping after a second cyber incident in December, following an earlier breach of customer data. In-store trading continues. The estimate was reported in ABC's markets live blog on Dec. 16.",
-      "detailZh": "Woolworths在12月第二次网络事件后暂停了线上购物，此前已发生客户数据泄露。门店仍正常营业。该估算见于ABC 12月16日市场直播。"
+      "category": "央行",
+      "source": "FOX 11 Online",
+      "sourceUrl": "https://fox11online.com/news/nation-world/fed-raises-rates-predicts-additional-increases-despite-pressure-to-lower-rates-by-trump-intrerest-kevin-warsh-federal-reserve-economy-borrowing-tariffs-central-bank",
+      "titleEn": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump",
+      "conclusionEn": "The Fed raised its benchmark rate a quarter point to 4.00%–4.25% on Dec 9 and signaled more hikes ahead.",
+      "conclusionZh": "美联储12月9日加息25基点至4.00%-4.25%，并暗示继续加息。",
+      "whyEn": "The hike under Chair Kevin Warsh drives bond yields, the dollar and valuations of growth stocks, and it ran against presidential pressure for cuts.",
+      "whyZh": "沃什主政下的加息影响债券收益率、美元和成长股估值，也与总统要求降息相悖。",
+      "detailEn": "The vote was unanimous. Officials project the rate reaching about 4.6% by the end of 2027, implying at least two more quarter-point hikes, and eight officials projected at least three. Core prices rose 3.3% in October, a three-year high. Chair Warsh said inflation remains elevated. This is from Dec 9, so it is slightly older than 48 hours, but it remains the main driver of this week's market moves.",
+      "detailZh": "投票结果为一致通过。官员预测利率到2027年底将升至约4.6%，意味着至少还有两次加息；八名官员预计至少加息三次。10月核心物价上涨3.3%，为三年高位。主席沃什表示通胀仍然偏高。该消息发生在12月9日，略超48小时，但仍是本周市场波动的主要推手。"
+    },
+    {
+      "category": "大宗商品",
+      "source": "Reuters",
+      "sourceUrl": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/",
+      "titleEn": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
+      "conclusionEn": "Brent fell 5.9% to $84.87 on Dec 11 as war-risk premiums eased; it was near $90 by Friday's close.",
+      "conclusionZh": "12月11日布伦特原油跌5.9%至84.87美元，战争溢价消退。",
+      "whyEn": "Oil is the key input for inflation and central-bank policy, and Hormuz risk affects shipping and energy costs worldwide.",
+      "whyZh": "油价是通胀和央行政策的关键变量，霍尔木兹风险影响全球航运和能源成本。",
+      "detailEn": "Brent fell $5.31 and WTI fell 5.6% to $77.29, heading for a second straight weekly decline of about 7%. The IEA cut its 2027 surplus outlook and China's crude imports fell 14% in the first 11 months. Commentary from Dec 19 reports Brent closing Friday near $90, so the selloff has partly reversed. Prices remain highly sensitive to Middle East headlines.",
+      "detailZh": "布伦特原油下跌5.31美元，WTI下跌5.6%至77.29美元，连续第二周下跌约7%。国际能源署下调了2027年供应过剩预期，中国前11个月原油进口下降14%。12月19日的评论称布伦特周五收于约90美元，跌幅已部分回补。油价仍对中东消息高度敏感。"
+    },
+    {
+      "category": "国际",
+      "source": "International Business Times",
+      "sourceUrl": "https://www.ibtimes.com/oil-prices-fall-iran-war-strait-hormuz-risks-3810773",
+      "titleEn": "Oil Prices Plummet on Netanyahu's Ousting and a House Resolution to Halt the Iran War",
+      "conclusionEn": "The US House passed a non-binding resolution 213–208 to curb the Iran war while Israel's leadership changed hands.",
+      "conclusionZh": "美国众议院以213比208通过非约束性决议限制伊朗战争。",
+      "whyEn": "The vote and Israel's leadership change could reshape the war's trajectory, affecting energy security and Gulf shipping.",
+      "whyZh": "表决和以色列政权更迭可能改变战争走向，影响能源安全与海湾航运。",
+      "detailEn": "The resolution led by Rep. Thomas Massie drew 209 Democrats and four Republicans. It is non-binding and now faces the Senate, which rejected an earlier version. Gadi Eisenkot replaced Benjamin Netanyahu as Israeli prime minister. The report says Iran has attacked more than 130 vessels in the Strait of Hormuz this year. This story dates from Dec 10–11, older than 48 hours.",
+      "detailZh": "由众议员托马斯·马西主导的决议获得209名民主党人和4名共和党人支持。该决议不具约束力，接下来将交参议院审议，参议院此前曾否决过类似版本。加迪·艾森科特接替内塔尼亚胡出任以色列总理。报道称今年伊朗已袭击霍尔木兹海峡逾130艘船只。该消息发生于12月10至11日，超过48小时。"
+    },
+    {
+      "category": "黄金",
+      "source": "Reuters",
+      "sourceUrl": "https://www.thestar.com.my/business/business-news/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook",
+      "titleEn": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
+      "conclusionEn": "Gold fell to about $3,666 an ounce, down 3.3% on the week, as the dollar strengthened and the Fed signaled more hikes.",
+      "conclusionZh": "黄金跌至约3,666美元，周跌3.3%，美元走强。",
+      "whyEn": "Rising US rates and a stronger dollar pressure non-yielding assets like gold and affect investors worldwide.",
+      "whyZh": "美国加息和美元走强压制黄金等无息资产，影响全球投资者。",
+      "detailEn": "Spot gold dropped to its lowest since Dec 4 while the dollar headed for a seventh straight weekly gain. Spot silver was $42.95, platinum $1,297.80 and palladium $894.21. OCBC sees $3,500 as an important support zone. This dates from Dec 11, older than 48 hours.",
+      "detailZh": "现货黄金跌至12月4日以来最低，美元有望连续第七周上涨。现货白银报42.95美元，铂金1,297.80美元，钯金894.21美元。华侨银行认为3,500美元是重要支撑位。该报道发布于12月11日，超过48小时。"
     }
   ],
   "businessTips": [
     {
-      "term": "Opportunity Cost",
+      "term": "Pareto Principle (80/20 Rule)",
       "category": "通用商业",
-      "explanationEn": "Opportunity cost is the value of the next-best alternative you give up when you choose something. Every decision about time, money or people has one, even when no cash changes hands. Making it explicit helps compare options fairly.",
-      "explanationZh": "机会成本是你做出选择时放弃的次优方案的价值。无论时间、金钱还是人力，每个决定都有机会成本，即便没有现金流出。把它说清楚，有助于公平比较各个选项。",
-      "exampleEn": "A manager spends 10 hours a week on bookkeeping worth $30/hour, while the same time on sales could earn $200/hour. The real cost of bookkeeping is the forgone sales.",
-      "exampleZh": "经理每周花10小时做账（市价30美元/小时），同样时间做销售可创造200美元/小时。做账的真实成本是放弃的销售收入。"
+      "explanationEn": "The Pareto Principle observes that roughly 80% of results come from 20% of causes. In business, a small share of customers, products or tasks usually drives most revenue or problems. Identifying that vital few lets you focus scarce time and money where it matters.",
+      "explanationZh": "帕累托法则指出约80%的结果来自20%的原因。在商业中，少数客户、产品或任务通常带来大部分收入或问题。找出这「关键少数」，就能把有限的时间和资金集中在最重要的地方。",
+      "exampleEn": "A cafe finds that 5 of its 25 menu items generate most of its profit. It promotes those items, trims the rest and cuts waste.",
+      "exampleZh": "一家咖啡馆发现25种菜品中有5种贡献了大部分利润，于是主推这5种，精简其余品类，减少浪费。"
     },
     {
-      "term": "Minimum Viable Product (MVP)",
+      "term": "Customer Acquisition Cost (CAC) Payback",
       "category": "创业副业",
-      "explanationEn": "An MVP is the simplest version of a product that lets you test a core assumption with real customers. It reduces wasted spending by validating demand before you build everything. Learning speed matters more than polish.",
-      "explanationZh": "MVP是能让你用真实客户检验核心假设的最简版产品。在大规模投入前验证需求，可减少浪费。学习速度比精致程度更重要。",
-      "exampleEn": "Before launching a meal-prep side business, cook 20 meals for neighbours via a simple order form. If repeat orders come, then invest in packaging and a website.",
-      "exampleZh": "开餐食配送副业前，先通过简单表单为邻居做20份餐。如果有人复购，再投入包装和网站。"
+      "explanationEn": "CAC payback is the time it takes for a customer's gross profit to repay what you spent to win them. A shorter payback means you can reinvest faster and grow with less outside funding. It is a core health check for any subscription or repeat-purchase business.",
+      "explanationZh": "CAC回收期是指一位客户产生的毛利润收回获客成本所需的时间。回收期越短，就能越快再投资，减少对外部融资的依赖。它是订阅制或复购型生意的核心健康指标。",
+      "exampleEn": "You spend $60 on ads to land a customer who yields $20 gross profit a month. Payback is 3 months, so you test whether cheaper channels shorten it.",
+      "exampleZh": "你花60美元广告费获得一位每月带来20美元毛利的客户，回收期为3个月，于是你测试更便宜的渠道能否缩短回收期。"
     },
     {
-      "term": "Duration (Interest-Rate Sensitivity)",
+      "term": "Real Interest Rate",
       "category": "投资金融",
-      "explanationEn": "Duration estimates how much a bond's price falls when interest rates rise. A bond with a duration of 7 loses about 7% in price if yields rise by 1 percentage point. Longer-dated bonds have higher duration and more rate risk.",
-      "explanationZh": "久期衡量利率上升时债券价格的下跌幅度。久期为7的债券，收益率上升1个百分点，价格约下跌7%。期限越长，久期越大，利率风险越高。",
-      "exampleEn": "With markets pricing possible Fed hikes, a fund holding 10-year bonds is more exposed than one holding 2-year bonds. Investors worried about hikes often shorten duration.",
-      "exampleZh": "市场预期美联储可能加息时，持有10年期债券的基金比持有2年期的更脆弱。担心加息的投资者常会缩短久期。"
+      "explanationEn": "The real interest rate is the nominal rate minus inflation, showing what your money actually earns in purchasing power. A positive real rate rewards savers, while a negative one erodes them. It also shapes how investors value stocks, bonds and gold.",
+      "explanationZh": "实际利率等于名义利率减去通胀率，反映你的钱在购买力上真正赚了多少。实际利率为正有利于储蓄者，为负则侵蚀储蓄。它也影响投资者对股票、债券和黄金的估值。",
+      "exampleEn": "If a deposit pays 4.5% while inflation is 3.3%, the real rate is about 1.2%. When real rates rise, non-yielding gold often becomes less attractive.",
+      "exampleZh": "若存款利率4.5%而通胀为3.3%，实际利率约为1.2%。实际利率上升时，不产生利息的黄金吸引力往往下降。"
     }
   ]
 }
