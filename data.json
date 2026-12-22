@@ -1,116 +1,92 @@
 {
-  "date": "2026-12-21",
-  "updatedAt": "2026-12-21T12:32:21+08:00",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T13:40:00+08:00",
   "news": [
     {
       "category": "财经",
       "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "titleEn": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "conclusionEn": "US stocks rebounded sharply last week, with the Nasdaq up about 5.5% and the S&P 500 up about 3.3%.",
-      "conclusionZh": "美股上周大幅反弹，纳指涨约5.5%，标普500涨约3.3%。",
-      "whyEn": "The swing from a Tuesday low to a three-day rally shows how fragile sentiment is around AI valuations and Fed rate-hike fears.",
-      "whyZh": "从周二低点到三连涨，显示市场对AI估值和美联储加息的情绪非常脆弱。",
-      "detailEn": "Tuesday marked the low, when the Nasdaq had erased all of its 2026 gains. The S&P 500 then posted its biggest two-day advance since April 2025. Hotter-than-expected producer prices stoked rate-hike fears early in the week, but investors bought beaten-down tech shares and strong December earnings from Broadcom, Oracle and Micron helped steady the market.",
-      "detailZh": "周二纳指一度抹去全部年内涨幅，随后标普500录得自2025年4月以来最大两日涨幅。周初生产者物价高于预期引发加息担忧，但投资者逢低买入科技股，博通、甲骨文和美光12月的强劲财报也稳住了市场。"
+      "sourceUrl": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "titleEn": "10-year Treasury yield retakes 5%. Why it's rising before the holidays",
+      "conclusionEn": "The 10-year Treasury yield climbed back above 5% as stocks rallied and traders braced for Wednesday's PCE inflation report.",
+      "conclusionZh": "10年期美债收益率重回5%，市场等待周三PCE数据。",
+      "whyEn": "Higher benchmark yields raise borrowing costs for governments, companies and homebuyers worldwide and pressure equity valuations.",
+      "whyZh": "基准收益率走高会抬升全球政府、企业和购房者的融资成本，并压制股票估值。",
+      "detailEn": "The 10-year yield rose to roughly 5.02% while the 30-year hit about 5.40%. Bond selling coincided with a four-day stock rally led by tech. Investors are watching the November PCE report for clues on Fed policy. Markets price a high chance of a January rate hike.",
+      "detailZh": "10年期收益率升至约5.02%，30年期约5.40%。债市抛售与科技股带动的四连涨同时出现。投资者正关注11月PCE数据，以判断美联储政策方向。市场认为1月加息的概率很高。"
+    },
+    {
+      "category": "科技政治",
+      "source": "CNBC",
+      "sourceUrl": "https://cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "titleEn": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "conclusionEn": "Congress passed a package tightening AI chip export controls and sent it to President Trump for signature.",
+      "conclusionZh": "美国国会通过收紧AI芯片出口管制的法案包，送交特朗普签署。",
+      "whyEn": "The law could reshape chip sales to China and affects Nvidia and the wider semiconductor supply chain.",
+      "whyZh": "该法案可能重塑对华芯片销售，影响英伟达及整个半导体供应链。",
+      "detailEn": "The House cleared the package after the Senate passed it by unanimous consent over the weekend. It raises penalties for violations, extends the statute of limitations and codifies bans on exporting the most powerful AI chips to adversaries. Congress would also gain power to review export licenses. The move follows hearings and investigations tied to alleged chip smuggling to China.",
+      "detailZh": "参议院周末一致通过后，众议院通过了该法案包。法案加重违规处罚、延长追诉时效，并将向对手国出口最先进AI芯片的禁令写入法律，国会还可审查出口许可。此举源于与芯片走私中国相关的听证和调查。"
+    },
+    {
+      "category": "能源",
+      "source": "Business Standard",
+      "sourceUrl": "https://business-standard.com/amp/markets/commodities/oil-prices-steady-as-hormuz-attacks-offset-by-higher-saudi-crude-exports-126122200073_1.html",
+      "titleEn": "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports",
+      "conclusionEn": "Brent held near $90 as tanker attacks around Hormuz were offset by a jump in Saudi exports.",
+      "conclusionZh": "霍尔木兹袭击与沙特出口增加相抵，布伦特油价稳在90美元附近。",
+      "whyEn": "Oil prices feed directly into inflation, shipping costs and central bank decisions globally.",
+      "whyZh": "油价直接影响全球通胀、航运成本和央行决策。",
+      "detailEn": "Brent traded around $90.7 on Tuesday in Asia. Attacks by Iran and Houthi forces on tankers and energy infrastructure raised supply fears. Saudi crude exports hit their highest since February, capping gains. Prices remain well below the war-time peak seen in October.",
+      "detailZh": "周二亚洲时段布伦特油价约90.7美元。伊朗及胡塞武装对油轮和能源设施的袭击加剧供应担忧，而沙特原油出口创2月以来新高，限制了涨幅。油价仍远低于10月战时高点。"
     },
     {
       "category": "科技",
-      "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
-      "titleEn": "Micron earnings test tech-fueled stock market rally",
-      "conclusionEn": "Micron beat Wall Street estimates and guided higher, but its stock still fell on profit-taking.",
-      "conclusionZh": "美光财报和指引均超预期，但股价因获利了结仍下跌。",
-      "whyEn": "Micron is a bellwether for AI memory demand, so its reaction sets the tone for the chip sector and the AI trade.",
-      "whyZh": "美光是AI存储需求的风向标，其股价反应会影响整个芯片板块和AI交易。",
-      "detailEn": "Micron reported adjusted EPS of $39.93 on revenue of $63.61 billion, ahead of consensus, and guided second-quarter revenue to about $68 billion, slightly above analyst expectations. Shares nonetheless slid, which CNBC partly attributed to profit-taking and disappointment over a new buyback authorization of roughly $36 billion. The episode shows that even strong results are not enough when expectations are already very high.",
-      "detailZh": "美光调整后每股收益39.93美元，营收636.1亿美元，均高于市场预期，并预计第二财季营收约680亿美元，略高于分析师预期。但股价仍下滑，CNBC认为部分原因是获利了结，以及市场对约360亿美元回购授权感到失望。这说明预期已很高时，强劲业绩也未必能推高股价。"
-    },
-    {
-      "category": "科技",
-      "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-      "titleEn": "Oracle pops 10% as analysts applaud earnings momentum",
-      "conclusionEn": "Oracle shares jumped about 10% after earnings, though debt and negative free cash flow remain concerns.",
-      "conclusionZh": "甲骨文财报后股价大涨约10%，但债务和负自由现金流仍令人担忧。",
-      "whyEn": "Oracle is a key test of whether heavy AI infrastructure spending can be financed and turned into profit.",
-      "whyZh": "甲骨文是检验AI基础设施巨额投入能否融资并转化为利润的关键案例。",
-      "detailEn": "Analysts praised the company's earnings momentum, and the stock rose roughly 9.9% the day after results. CNBC noted the company still has negative free cash flow and nearly $135 billion in debt. Its remaining performance obligations also declined to $638 billion from $664 billion, partly due to an interim US government rule restricting access to AI computing power.",
-      "detailZh": "分析师称赞其盈利势头，财报次日股价上涨约9.9%。CNBC指出公司自由现金流仍为负，债务近1350亿美元；剩余履约义务也从6640亿美元降至6380亿美元，部分原因是美国政府限制AI算力获取的临时规定。"
+      "source": "Fortune",
+      "sourceUrl": "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
+      "titleEn": "Amazon's deal with AI agent Instinct is a power move against Meta's Muse",
+      "conclusionEn": "Amazon opened its Alexa shopping catalog to an outside AI agent, Instinct, for the first time.",
+      "conclusionZh": "亚马逊首次向外部AI助手Instinct开放购物目录。",
+      "whyEn": "It signals how big retailers may control access in the emerging market for AI shopping agents.",
+      "whyZh": "这显示大型零售商将如何掌控新兴AI购物代理市场的入口。",
+      "detailEn": "Instinct can surface Amazon product recommendations to US users through a shopping MCP bridge, while checkout stays with Amazon. Amazon has blocked many outside agents, including Meta's, and sued Perplexity over its shopping agent. The deal is seen as leverage in talks with other AI firms.",
+      "detailZh": "Instinct可通过购物MCP接口向美国用户展示亚马逊商品推荐，结账仍在亚马逊完成。亚马逊此前屏蔽了包括Meta在内的多家外部代理，并起诉了Perplexity。此举被视为与其他AI公司谈判的筹码。"
     },
     {
       "category": "财经",
       "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-      "titleEn": "Fed interest rate decision December 2026: Live updates",
-      "conclusionEn": "The Fed raised interest rates again at its December 9 meeting and signaled further hikes in 2027.",
-      "conclusionZh": "美联储12月9日再度加息，并暗示2027年还会继续加息。",
-      "whyEn": "Rate hikes tighten financial conditions worldwide, pressuring equities, borrowers and gold while supporting the dollar.",
-      "whyZh": "加息会收紧全球金融环境，压制股市、借款人和黄金，并支撑美元。",
-      "detailEn": "CNBC's live coverage tracked the decision and the press conference of the new Fed chair, Kevin Warsh. Other outlets reported a 25 basis point increase and a dot plot pointing to two more hikes next year, though details varied by source, so check the CNBC page for exact figures. Markets later focused on whether hotter inflation data would bring the next hike forward.",
-      "detailZh": "CNBC直播追踪了此次决议及新任美联储主席沃什的记者会。其他媒体报道称加息25个基点，点阵图显示2027年还将加息两次，但各来源细节不一，具体数字请以CNBC原文为准。此后市场关注通胀数据是否会让下次加息提前。"
-    },
-    {
-      "category": "财经",
-      "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/gold-price-today-federal-reserve-metals.html",
-      "titleEn": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
-      "conclusionEn": "Gold fell to a two-week low as a stronger dollar and higher yields weighed on the metal.",
-      "conclusionZh": "黄金因美元走强和收益率上升跌至两周低点。",
-      "whyEn": "Gold's reaction shows how Fed hike expectations are driving commodities and safe-haven flows.",
-      "whyZh": "黄金走势显示美联储加息预期正在主导大宗商品和避险资金流向。",
-      "detailEn": "Spot gold dropped more than 2% to about $3,613 per ounce on December 16, its lowest since December 2. It recovered slightly the next day. Traders cite the prospect of more Fed hikes in 2027, which raise the opportunity cost of holding non-yielding assets.",
-      "detailZh": "12月16日现货黄金下跌超2%，约至每盎司3613美元，为12月2日以来最低，次日小幅回升。交易员认为2027年可能继续加息，抬高了持有无息资产的机会成本。"
-    },
-    {
-      "category": "财经",
-      "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-      "titleEn": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves",
-      "conclusionEn": "The 10-year Treasury yield rose as investors weighed retail sales data and stock moves, with yields hovering near 5%.",
-      "conclusionZh": "投资者评估零售数据和股市走势，10年期美债收益率上升，接近5%。",
-      "whyEn": "Yields near 5% raise borrowing costs for governments, companies and mortgage borrowers and weigh on equity valuations.",
-      "whyZh": "收益率逼近5%会推高政府、企业和房贷成本，并压制股票估值。",
-      "detailEn": "CNBC reported the 10-year yield climbing mid-week; a related CNBC report put it around 4.99% on December 17, with the 2-year near 4.82% and the 30-year near 5.38%. Persistently strong core producer prices (up 0.4% in November) are why traders still expect further Fed hikes.",
-      "detailZh": "CNBC报道10年期收益率在周中上行；另一篇CNBC报道称12月17日约为4.99%，2年期约4.82%，30年期约5.38%。11月核心生产者物价上涨0.4%，持续偏强，是交易员仍预期美联储进一步加息的原因。"
-    },
-    {
-      "category": "国际",
-      "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
-      "titleEn": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
-      "conclusionEn": "Oil fell after a US House vote to curb the Iran war and Netanyahu's removal as Israeli prime minister.",
-      "conclusionZh": "美国众议院投票限制伊朗战争、内塔尼亚胡下台后，油价下跌。",
-      "whyEn": "Markets are pricing in a possible de-escalation of the Iran conflict, which affects oil supply through the Strait of Hormuz.",
-      "whyZh": "市场在押注伊朗冲突可能降温，这关系到经霍尔木兹海峡的石油供应。",
-      "detailEn": "The House narrowly backed a resolution to halt the war unless Congress authorizes it, and Gadi Eisenkot ousted Benjamin Netanyahu with a fragile minority government. Brent was down about 1.3% near $89 and WTI near $81 in early trade. Analysts stressed this reflects hopes for peace, not peace itself. This item is from December 11, older than the usual 48-hour window.",
-      "detailZh": "众议院以微弱优势通过决议，除非国会授权否则停止战争；加迪·艾森科特以脆弱的少数派政府取代内塔尼亚胡。早盘布伦特跌约1.3%至89美元附近，WTI约81美元。分析师强调这反映的是对和平的预期而非和平本身。注：此条为12月11日新闻，超出常规48小时范围。"
+      "sourceUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "titleEn": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "conclusionEn": "Fed's Williams said AI spending is pushing prices up and will likely require somewhat higher rates.",
+      "conclusionZh": "美联储威廉姆斯称AI投资推高物价，利率可能需要更高。",
+      "whyEn": "A senior Fed official tying rates to the AI boom shapes expectations for borrowing costs and tech valuations.",
+      "whyZh": "美联储高官把利率与AI热潮挂钩，影响借贷成本和科技股估值预期。",
+      "detailEn": "Williams described AI investment as a lasting demand shock that suppliers struggle to meet. He expects further tightening next year and inflation returning to 2% only around 2029. CME FedWatch put the odds of a January hike near 85%. (Published Dec 18, slightly older than 48 hours but still driving markets.)",
+      "detailZh": "威廉姆斯称AI投资是供给难以满足的持续性需求冲击，预计明年继续收紧，通胀约在2029年才回到2%。CME FedWatch显示1月加息概率约85%。（12月18日发布，略超48小时，但仍在影响市场。）"
     }
   ],
   "businessTips": [
     {
-      "term": "Opportunity Cost",
+      "term": "Sunk Cost Fallacy",
       "category": "通用商业",
-      "explanationEn": "Opportunity cost is the value of the best alternative you give up when you make a choice. It forces you to compare options instead of judging each in isolation. Good managers use it to decide where time, money and people create the most value.",
-      "explanationZh": "机会成本是你做出选择时放弃的最佳替代方案的价值。它迫使你比较多个选项，而不是孤立地评判。优秀的管理者用它来决定时间、资金和人力投向哪里最有价值。",
-      "exampleEn": "A cafe owner spends 10 hours a week on bookkeeping that a $30/hour bookkeeper could do. If those hours could generate $100/hour in new catering sales, doing it herself costs her $70 an hour.",
-      "exampleZh": "咖啡店老板每周花10小时做账，而记账员每小时只要30美元。如果这10小时本可以通过拓展外卖订单赚到每小时100美元，自己做账每小时就多损失70美元。"
+      "explanationEn": "The sunk cost fallacy is continuing a project because of what you've already spent, not because of future returns. Money, time and effort already spent can't be recovered, so they should not drive the next decision. Good managers judge only on future costs and benefits.",
+      "explanationZh": "沉没成本谬误指因为已经投入而继续做某件事，而不是因为未来回报。已花掉的钱、时间和精力无法收回，不应左右下一步决定。优秀的管理者只看未来的成本与收益。",
+      "exampleEn": "A company has spent $500k on a software build that needs another $300k and will still underperform. Cancelling and buying an off-the-shelf tool for $50k is the better choice despite the money already spent.",
+      "exampleZh": "公司已为软件开发花了50万美元，还需30万且效果仍不佳。尽管已投入很多，取消并改买5万美元的现成工具才是更好的选择。"
     },
     {
-      "term": "Minimum Viable Offer",
+      "term": "Customer Discovery Interviews",
       "category": "创业副业",
-      "explanationEn": "A minimum viable offer is the simplest version of a product or service that someone will actually pay for. It lets you test demand before building anything expensive. Selling first and building later reduces the risk of a side business failing.",
-      "explanationZh": "最小可行产品（服务）是别人真正愿意付费的最简版本。它让你在投入大成本之前验证需求。先卖后做能降低副业失败的风险。",
-      "exampleEn": "A designer wanting to start a branding side business sells three fixed-price logo packages through a one-page site and a few posts. After five paying clients she knows what to systematize.",
-      "exampleZh": "想做品牌副业的设计师用一页网站和几条帖子卖三档固定价格的Logo套餐。拿到五个付费客户后，她就知道该把哪些流程标准化。"
+      "explanationEn": "Customer discovery means talking to potential buyers before building a product to learn their real problems. Ask about past behavior, not hypothetical opinions. It is the cheapest way to test whether a side business has demand.",
+      "explanationZh": "客户发现访谈是在做产品前与潜在买家交流，了解他们真实的痛点。要问过去的行为，而不是假设性的看法。这是检验副业是否有需求最便宜的方式。",
+      "exampleEn": "Before launching a meal-prep side hustle, interview 15 busy professionals about how they handled dinner last week and what they paid. If few pay for solutions today, rethink the idea.",
+      "exampleZh": "启动备餐副业前，访谈15位忙碌的上班族，问他们上周怎么解决晚餐、花了多少钱。如果很少人为此付费，就该重新考虑想法。"
     },
     {
-      "term": "Duration Risk",
+      "term": "Real Yield",
       "category": "投资金融",
-      "explanationEn": "Duration measures how sensitive a bond's price is to changes in interest rates. The longer the duration, the more the price falls when rates rise. It matters most when central banks are hiking.",
-      "explanationZh": "久期衡量债券价格对利率变化的敏感程度。久期越长，利率上升时价格跌得越多。在央行加息阶段尤其重要。",
-      "exampleEn": "A bond fund with a duration of 7 years loses roughly 7% in value if yields rise by one percentage point, while a 1-year duration fund loses only about 1%.",
-      "exampleZh": "久期为7年的债券基金，如果收益率上升一个百分点，价值大约下跌7%；而久期1年的基金只跌约1%。"
+      "explanationEn": "Real yield is a bond's nominal yield minus expected inflation. It shows the actual purchasing power return investors earn. Rising real yields tend to pressure stocks and gold because safe assets become more attractive.",
+      "explanationZh": "实际收益率等于债券名义收益率减去预期通胀，反映投资者真实的购买力回报。实际收益率上升时，安全资产更有吸引力，通常压制股票和黄金。",
+      "exampleEn": "With a 10-year yield of 5% and expected inflation of 3%, the real yield is about 2%. That makes bonds a stronger competitor to richly valued tech stocks.",
+      "exampleZh": "10年期收益率5%、预期通胀3%时，实际收益率约2%，使债券对估值偏高的科技股构成更强竞争。"
     }
   ]
 }
