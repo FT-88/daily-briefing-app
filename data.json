@@ -1,92 +1,116 @@
 {
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T13:40:00+08:00",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T12:39:02+08:00",
   "news": [
-    {
-      "category": "财经",
-      "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "titleEn": "10-year Treasury yield retakes 5%. Why it's rising before the holidays",
-      "conclusionEn": "The 10-year Treasury yield climbed back above 5% as stocks rallied and traders braced for Wednesday's PCE inflation report.",
-      "conclusionZh": "10年期美债收益率重回5%，市场等待周三PCE数据。",
-      "whyEn": "Higher benchmark yields raise borrowing costs for governments, companies and homebuyers worldwide and pressure equity valuations.",
-      "whyZh": "基准收益率走高会抬升全球政府、企业和购房者的融资成本，并压制股票估值。",
-      "detailEn": "The 10-year yield rose to roughly 5.02% while the 30-year hit about 5.40%. Bond selling coincided with a four-day stock rally led by tech. Investors are watching the November PCE report for clues on Fed policy. Markets price a high chance of a January rate hike.",
-      "detailZh": "10年期收益率升至约5.02%，30年期约5.40%。债市抛售与科技股带动的四连涨同时出现。投资者正关注11月PCE数据，以判断美联储政策方向。市场认为1月加息的概率很高。"
-    },
     {
       "category": "科技政治",
       "source": "CNBC",
-      "sourceUrl": "https://cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "titleEn": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "conclusionEn": "Congress passed a package tightening AI chip export controls and sent it to President Trump for signature.",
-      "conclusionZh": "美国国会通过收紧AI芯片出口管制的法案包，送交特朗普签署。",
-      "whyEn": "The law could reshape chip sales to China and affects Nvidia and the wider semiconductor supply chain.",
-      "whyZh": "该法案可能重塑对华芯片销售，影响英伟达及整个半导体供应链。",
-      "detailEn": "The House cleared the package after the Senate passed it by unanimous consent over the weekend. It raises penalties for violations, extends the statute of limitations and codifies bans on exporting the most powerful AI chips to adversaries. Congress would also gain power to review export licenses. The move follows hearings and investigations tied to alleged chip smuggling to China.",
-      "detailZh": "参议院周末一致通过后，众议院通过了该法案包。法案加重违规处罚、延长追诉时效，并将向对手国出口最先进AI芯片的禁令写入法律，国会还可审查出口许可。此举源于与芯片走私中国相关的听证和调查。"
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "titleEn": "AI chip export bill: Why, when, and how China may choose to retaliate",
+      "conclusionEn": "China vowed countermeasures if the U.S. enacts the AI chip export controls Congress has sent to President Trump.",
+      "conclusionZh": "中国称若美国实施AI芯片出口管制新法，将坚决反制。",
+      "whyEn": "A retaliation could hit rare-earth supplies and escalate the U.S.-China tech conflict across global supply chains.",
+      "whyZh": "反制可能波及稀土供应，让中美科技冲突冲击全球供应链。",
+      "detailEn": "The House passed the package 331-0 on Monday and it now awaits Trump's signature. China's Commerce Ministry said it would take resolute countermeasures but did not specify them. Analysts think Beijing may hold back for now, with rare-earth export curbs a widely suspected option. A rare-earth truce is due to expire on January 10, 2027.",
+      "detailZh": "众议院周一以331比0通过该法案包，目前等待特朗普签署。中国商务部表示将坚决反制，但未说明具体措施。分析认为北京眼下可能保持克制，限制稀土出口是外界普遍猜测的选项之一。稀土休战协议将于2027年1月10日到期。"
     },
     {
       "category": "能源",
-      "source": "Business Standard",
-      "sourceUrl": "https://business-standard.com/amp/markets/commodities/oil-prices-steady-as-hormuz-attacks-offset-by-higher-saudi-crude-exports-126122200073_1.html",
-      "titleEn": "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports",
-      "conclusionEn": "Brent held near $90 as tanker attacks around Hormuz were offset by a jump in Saudi exports.",
-      "conclusionZh": "霍尔木兹袭击与沙特出口增加相抵，布伦特油价稳在90美元附近。",
-      "whyEn": "Oil prices feed directly into inflation, shipping costs and central bank decisions globally.",
-      "whyZh": "油价直接影响全球通胀、航运成本和央行决策。",
-      "detailEn": "Brent traded around $90.7 on Tuesday in Asia. Attacks by Iran and Houthi forces on tankers and energy infrastructure raised supply fears. Saudi crude exports hit their highest since February, capping gains. Prices remain well below the war-time peak seen in October.",
-      "detailZh": "周二亚洲时段布伦特油价约90.7美元。伊朗及胡塞武装对油轮和能源设施的袭击加剧供应担忧，而沙特原油出口创2月以来新高，限制了涨幅。油价仍远低于10月战时高点。"
-    },
-    {
-      "category": "科技",
-      "source": "Fortune",
-      "sourceUrl": "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
-      "titleEn": "Amazon's deal with AI agent Instinct is a power move against Meta's Muse",
-      "conclusionEn": "Amazon opened its Alexa shopping catalog to an outside AI agent, Instinct, for the first time.",
-      "conclusionZh": "亚马逊首次向外部AI助手Instinct开放购物目录。",
-      "whyEn": "It signals how big retailers may control access in the emerging market for AI shopping agents.",
-      "whyZh": "这显示大型零售商将如何掌控新兴AI购物代理市场的入口。",
-      "detailEn": "Instinct can surface Amazon product recommendations to US users through a shopping MCP bridge, while checkout stays with Amazon. Amazon has blocked many outside agents, including Meta's, and sued Perplexity over its shopping agent. The deal is seen as leverage in talks with other AI firms.",
-      "detailZh": "Instinct可通过购物MCP接口向美国用户展示亚马逊商品推荐，结账仍在亚马逊完成。亚马逊此前屏蔽了包括Meta在内的多家外部代理，并起诉了Perplexity。此举被视为与其他AI公司谈判的筹码。"
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
+      "titleEn": "Oil prices jump more than 3% on escalating Middle East attacks",
+      "conclusionEn": "Oil rose about 3% on Tuesday, with Brent above $93, as attacks on tankers and Saudi energy sites escalated.",
+      "conclusionZh": "中东袭击升级，油价周二涨约3%，布伦特突破93美元。",
+      "whyEn": "Costlier oil feeds inflation and shipping costs and complicates central banks' rate decisions.",
+      "whyZh": "油价走高推升通胀和航运成本，让各国央行决策更棘手。",
+      "detailEn": "Brent reached $93.35 a barrel in Tuesday trading and WTI $84.30, both near three-week intraday highs. Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz after explosions. Houthi attacks on Saudi energy facilities added to supply worries. Higher Saudi exports have been a partial offset.",
+      "detailZh": "周二盘中布伦特原油触及93.35美元，WTI达84.30美元，均接近三周高点。伊朗革命卫队称四艘油轮在霍尔木兹海峡爆炸起火。胡塞武装对沙特能源设施的袭击加剧了供应担忧，沙特出口增加起到部分对冲作用。"
     },
     {
       "category": "财经",
       "source": "CNBC",
-      "sourceUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "titleEn": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "conclusionEn": "Fed's Williams said AI spending is pushing prices up and will likely require somewhat higher rates.",
-      "conclusionZh": "美联储威廉姆斯称AI投资推高物价，利率可能需要更高。",
-      "whyEn": "A senior Fed official tying rates to the AI boom shapes expectations for borrowing costs and tech valuations.",
-      "whyZh": "美联储高官把利率与AI热潮挂钩，影响借贷成本和科技股估值预期。",
-      "detailEn": "Williams described AI investment as a lasting demand shock that suppliers struggle to meet. He expects further tightening next year and inflation returning to 2% only around 2029. CME FedWatch put the odds of a January hike near 85%. (Published Dec 18, slightly older than 48 hours but still driving markets.)",
-      "detailZh": "威廉姆斯称AI投资是供给难以满足的持续性需求冲击，预计明年继续收紧，通胀约在2029年才回到2%。CME FedWatch显示1月加息概率约85%。（12月18日发布，略超48小时，但仍在影响市场。）"
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "titleEn": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "conclusionEn": "S&P cut Nvidia's credit rating one notch to AA-, and the shares fell as chip stocks ended Wall Street's four-day rally.",
+      "conclusionZh": "标普下调英伟达评级至AA-，芯片股拖累美股结束四连涨。",
+      "whyEn": "Nvidia is central to the AI trade, so governance and export risks can move entire indexes.",
+      "whyZh": "英伟达是AI行情核心，其治理和出口风险足以牵动大盘。",
+      "detailEn": "S&P cited possible export-control violations and weak executive oversight, and kept a negative outlook. The agency said Nvidia's business and financial fundamentals remain strong. The stock fell about 4.6% on Tuesday, while the S&P 500 lost 0.42% and the Nasdaq 1.08%. Further downgrades are possible depending on what investigations find.",
+      "detailZh": "标普称原因是潜在的出口管制违规和高管层监督不足，并维持负面展望，同时认为公司业务和财务基本面依然强劲。英伟达周二股价下跌约4.6%，标普500跌0.42%，纳指跌1.08%。若调查结果不利，评级可能进一步下调。"
+    },
+    {
+      "category": "经济",
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/video/2026/12/22/december-consumer-confidence-comes-in-at-92-point-2-below-estimates.html",
+      "titleEn": "December consumer confidence comes in at 92.2, below estimates",
+      "conclusionEn": "U.S. consumer confidence fell to 92.2 in December from 102.4, well below the 103.3 forecast.",
+      "conclusionZh": "美国12月消费者信心降至92.2，远低于预期。",
+      "whyEn": "Consumer spending drives the U.S. economy, so weaker sentiment raises doubts about 2027 growth.",
+      "whyZh": "消费是美国经济主引擎，信心走弱令2027年增长前景蒙阴。",
+      "detailEn": "The Conference Board index dropped about 10 points from November. Its economist pointed to stock market losses, the Fed's signals of higher rates, persistent inflation and weaker views of job growth. Falling gas prices partly offset the decline. Investors now turn to the PCE inflation report for clues on a possible January rate hike.",
+      "detailZh": "世界大型企业联合会指数较11月下降约10点。该机构经济学家认为原因包括股市下跌、美联储释放加息信号、通胀居高不下以及就业增长预期转弱，油价回落仅部分抵消。投资者接下来将关注PCE通胀数据，判断1月是否加息。"
+    },
+    {
+      "category": "国际",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+      "titleEn": "Russia pounds Ukraine's Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "conclusionEn": "Russian strikes on Kyiv and Zaporizhzhia killed at least seven people ahead of a planned Christmas ceasefire.",
+      "conclusionZh": "停火前夕俄军猛袭基辅和扎波罗热，至少7人死亡。",
+      "whyEn": "The holiday truces are a test of whether U.S.-led peace efforts can make progress.",
+      "whyZh": "节日停火是检验美国主导的和平斡旋能否推进的试金石。",
+      "detailEn": "Ballistic missiles hit Kyiv on Tuesday evening, killing at least one person and disrupting power, heat and water. Strikes on Zaporizhzhia killed at least six. The first of three three-day ceasefires is due to start at 12:01am Moscow time on Thursday, with later truces for New Year and Orthodox Christmas. They followed Trump's calls with both Zelenskyy and Putin.",
+      "detailZh": "周二晚弹道导弹袭击基辅，至少1人死亡，电力、供暖和供水受影响；扎波罗热遇袭造成至少6人死亡。三轮为期三天的停火中，首轮定于莫斯科时间周四零时1分开始，之后还有新年和东正教圣诞停火。此前特朗普分别与泽连斯基和普京通了电话。"
+    },
+    {
+      "category": "科技监管",
+      "source": "FTC",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "titleEn": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children's Privacy",
+      "conclusionEn": "The FTC, Pennsylvania and Utah sued Roblox and its CEO over child safety and privacy.",
+      "conclusionZh": "美国FTC联合两州起诉Roblox，指其危害儿童安全和隐私。",
+      "whyEn": "The case could set tougher safety and privacy standards for platforms used by children.",
+      "whyZh": "此案可能抬高所有面向儿童平台的安全与隐私合规标准。",
+      "detailEn": "The complaint, filed in federal court in Utah, names CEO David Baszucki as well. It alleges Roblox misled parents about safety controls and left gaps in chat filtering. It also alleges violations of the Children's Online Privacy Protection Rule for failing to get parental consent for users under 13. The claims have not been proven in court.",
+      "detailZh": "起诉书提交至犹他州联邦法院，首席执行官David Baszucki也被列为被告。指控称Roblox就安全控制功能误导家长，聊天过滤存在漏洞，且未就13岁以下用户取得家长同意，违反儿童网络隐私保护规则。上述指控尚未经法院认定。"
+    },
+    {
+      "category": "航天科技",
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "titleEn": "SpaceX recovers Starship's booster and spacecraft for the first time in test flight",
+      "conclusionEn": "SpaceX recovered both the Starship booster and upper stage in the same test flight for the first time.",
+      "conclusionZh": "SpaceX首次在同一次试飞中回收星舰助推器和飞船。",
+      "whyEn": "Full reusability could sharply cut launch costs and matters for NASA's moon plans.",
+      "whyZh": "完全可复用有望大幅降低发射成本，也关系到NASA登月计划。",
+      "detailEn": "The launch tower caught the booster minutes after liftoff and caught the upper stage on Tuesday after roughly 22 hours in orbit. The flight also deployed 24 Starlink V3 satellites. NASA needs Starship ready late next year for a rehearsal mission ahead of an astronaut moon landing. SpaceX is now a listed company, so progress is also watched by investors.",
+      "detailZh": "发射塔在起飞数分钟后接住助推器，周二又在飞船绕地约22小时后将其接住。此次飞行还部署了24颗星链V3卫星。NASA需要星舰在明年末做好准备，执行载人登月前的预演任务。SpaceX已是上市公司，进展也备受投资者关注。"
     }
   ],
   "businessTips": [
     {
-      "term": "Sunk Cost Fallacy",
+      "term": "Principal-Agent Problem",
       "category": "通用商业",
-      "explanationEn": "The sunk cost fallacy is continuing a project because of what you've already spent, not because of future returns. Money, time and effort already spent can't be recovered, so they should not drive the next decision. Good managers judge only on future costs and benefits.",
-      "explanationZh": "沉没成本谬误指因为已经投入而继续做某件事，而不是因为未来回报。已花掉的钱、时间和精力无法收回，不应左右下一步决定。优秀的管理者只看未来的成本与收益。",
-      "exampleEn": "A company has spent $500k on a software build that needs another $300k and will still underperform. Cancelling and buying an off-the-shelf tool for $50k is the better choice despite the money already spent.",
-      "exampleZh": "公司已为软件开发花了50万美元，还需30万且效果仍不佳。尽管已投入很多，取消并改买5万美元的现成工具才是更好的选择。"
+      "explanationEn": "The principal-agent problem arises when someone acting for you has different incentives from yours and knows more than you do. The agent may favor their own payoff over your goal. Aligned incentives, clear measures and transparency reduce the gap.",
+      "explanationZh": "委托代理问题指替你办事的人与你利益不一致，而且掌握的信息比你多，可能优先顾自己的收益。让激励一致、指标清晰、过程透明，可以缩小这种偏差。",
+      "exampleEn": "An agent paid a percentage of the sale price may push a homeowner to accept a quick offer, since waiting weeks for a bit more adds little to the commission. A higher rate above a target price aligns both sides.",
+      "exampleZh": "按成交价抽佣的中介可能催房东接受较快的出价，因为多等几周多卖一点，佣金增加有限。约定超过目标价部分提高佣金比例，可让双方利益一致。"
     },
     {
-      "term": "Customer Discovery Interviews",
+      "term": "Founder-Market Fit",
       "category": "创业副业",
-      "explanationEn": "Customer discovery means talking to potential buyers before building a product to learn their real problems. Ask about past behavior, not hypothetical opinions. It is the cheapest way to test whether a side business has demand.",
-      "explanationZh": "客户发现访谈是在做产品前与潜在买家交流，了解他们真实的痛点。要问过去的行为，而不是假设性的看法。这是检验副业是否有需求最便宜的方式。",
-      "exampleEn": "Before launching a meal-prep side hustle, interview 15 busy professionals about how they handled dinner last week and what they paid. If few pay for solutions today, rethink the idea.",
-      "exampleZh": "启动备餐副业前，访谈15位忙碌的上班族，问他们上周怎么解决晚餐、花了多少钱。如果很少人为此付费，就该重新考虑想法。"
+      "explanationEn": "Founder-market fit is how well your experience, network and interests match the market you want to serve. A good match helps you spot real problems sooner and reach first customers more cheaply. It is especially useful for side businesses with little time and money.",
+      "explanationZh": "创始人与市场匹配度，指你的经验、人脉和兴趣与目标市场的契合程度。匹配度高，更容易早发现真问题，也能更低成本找到首批客户。对时间和资金有限的副业尤其有用。",
+      "exampleEn": "A nurse who builds a shift-planning template for ward colleagues knows the pain points firsthand and can find testers at work. An outsider would need months to learn the same things.",
+      "exampleZh": "一位护士为病房同事做排班模板，对痛点有亲身体会，身边就能找到试用者。外行可能要花几个月才能了解同样的情况。"
     },
     {
-      "term": "Real Yield",
+      "term": "Emergency Fund",
       "category": "投资金融",
-      "explanationEn": "Real yield is a bond's nominal yield minus expected inflation. It shows the actual purchasing power return investors earn. Rising real yields tend to pressure stocks and gold because safe assets become more attractive.",
-      "explanationZh": "实际收益率等于债券名义收益率减去预期通胀，反映投资者真实的购买力回报。实际收益率上升时，安全资产更有吸引力，通常压制股票和黄金。",
-      "exampleEn": "With a 10-year yield of 5% and expected inflation of 3%, the real yield is about 2%. That makes bonds a stronger competitor to richly valued tech stocks.",
-      "exampleZh": "10年期收益率5%、预期通胀3%时，实际收益率约2%，使债券对估值偏高的科技股构成更强竞争。"
+      "explanationEn": "An emergency fund is cash set aside for job loss, medical bills or urgent repairs, commonly three to six months of essential expenses. Keeping it somewhere safe and easy to access means you won't have to borrow at high rates or sell investments at a bad time. Build it before taking more investment risk.",
+      "explanationZh": "应急基金是为失业、医疗或紧急维修预留的现金，通常为三到六个月的必要开支。放在安全、易取用的地方，可避免高息借钱或在低点被迫卖出投资。应先备好它，再承担更多投资风险。",
+      "exampleEn": "If essential costs are $3,000 a month, aim for $9,000 to $18,000 in a high-interest savings account. Freelancers with irregular income may want the higher end.",
+      "exampleZh": "每月必要开支3000美元，可在高息储蓄账户存9000至18000美元。收入不稳定的自由职业者宜取上限。"
     }
   ]
 }
